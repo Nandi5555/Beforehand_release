@@ -30,6 +30,12 @@ A saved answer hides its text. You say it aloud first. Then you open it, compare
 
 ![A saved answer, opened after saying it aloud](pictures/practice.webp)
 
+## It stays beside your work
+
+The window is small and stays in front of your editor or your notes while you practise. Keys move it, hide it, scroll the answer and ask the question, and you can change every one of them. In the settings you can also make it an ordinary window.
+
+![The keys of Beforehand, shown on a keyboard](pictures/keys.webp)
+
 ## Your choice of model
 
 Beforehand works with models from OpenAI, Anthropic, Google, xAI and DeepSeek. If you use [Ollama](https://ollama.com), the models on your computer are in the same menu, and a question to one of them stays there. Ollama's own cloud models are marked.
@@ -55,10 +61,10 @@ It needs a Mac with an Apple chip. The version for Windows comes next.
 2. Open it once and close the warning. It appears because Apple has not checked the app.
 3. Go to System Settings, Privacy & Security, and press "Open Anyway".
 
-Signing in is by invitation. Without an account you can press "Look around with sample answers". Then you see the whole app, with answers that are ready.
+Then create an account in the app: your browser opens, and a code comes by e-mail. Real answers open one account after the other. Until then, and also without an account, you can look around with sample answers and see the whole app.
 
 ## Made with
 
-The app is made with Electron, Lit and plain JavaScript, the website with React, TypeScript and WebGL, and the server with Node.js, Express and PostgreSQL. The app has 483 automatic tests. They run against a small pretend server, so no test ever calls a real AI.
+The app is made with Electron, Lit and plain JavaScript, the website with React, TypeScript and WebGL, and the server with Node.js, Express and PostgreSQL. The app has 567 automatic tests. They run against a small pretend server, so no test ever calls a real AI.
 
 This repository holds the finished app of every version, see [Releases](../../releases). The source code is private.
